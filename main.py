@@ -22,7 +22,7 @@ ALCOHOL_CONTENT = {
     "pivo": 0.05, "beer": 0.05,
     "víno": 0.12, "wine": 0.12,
     "tvrdé": 0.40, "vodka": 0.40, "whiskey": 0.40, "rum": 0.40, "borovička": 0.40,
-    "slivovica": 0.52
+    "slivovica": 0.52, "domáca": 0.52
 }
 
 @app.get("/")
